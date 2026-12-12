@@ -11,8 +11,8 @@
 :root{color-scheme:light dark;--bg:light-dark(#fbf4e8,#1c130e);--card:light-dark(#fffdf8,#2a1d16);--ink:light-dark(#2a1a12,#f6ead8);--soft:light-dark(#6b5546,#cdb9a3);--line:light-dark(#ead9c2,#4a3528);--brown:#2a1a12;--red:light-dark(#a8372a,#f07a62);--gold:light-dark(#b27a2c,#e6b062);--tint:light-dark(#f4e6d0,#33241b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Noto Sans KR',system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:'Black Han Sans','Noto Sans KR',sans-serif;font-weight:400;line-height:1.15;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 'Noto Sans KR',system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2{font-family:'Black Han Sans','Noto Sans KR',sans-serif;font-weight:400;line-height:1.35;margin:0}h3{font-family:'Noto Sans KR',sans-serif;font-weight:900;line-height:1.4;margin:0}
 h2{font-size:clamp(28px,4vw,42px)}h3{font-size:22px}
 p{margin:0}a{color:var(--red)}img,video{display:block;max-width:100%}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
@@ -47,7 +47,7 @@ td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 <style>
 .hero{background:var(--brown);color:#f6ead8}
 .hero .hero-in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;align-items:center;padding-top:56px;padding-bottom:56px}
-.hero h1{font-size:clamp(34px,5.4vw,58px);margin:14px 0 16px}
+.hero h1{font-size:clamp(32px,5.4vw,58px);margin:14px 0 16px;line-height:1.3}
 .hero .sub{font-size:17px;color:#e2cdb2;max-width:620px}
 .hero .who{font-size:14px;color:#cdb9a3;margin-top:18px}
 .hero .tag{background:#a8372a;color:#fff}
@@ -55,8 +55,8 @@ td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .hero .cap{font-size:13px;color:#cdb9a3;margin-top:8px}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:1px;background:#4a3528;border-top:1px solid #4a3528}
 .kpis{padding:0;max-width:none}.kpis div{background:var(--brown);padding:18px 16px}
-.kpis b{display:block;font-family:'Black Han Sans',sans-serif;font-weight:400;font-size:clamp(24px,3vw,38px);color:#e6b062;line-height:1.1}
-.kpis span{font-size:14px;color:#e2cdb2;display:block;line-height:1.4}
+.kpis b{display:block;font-family:'Black Han Sans',sans-serif;font-weight:400;font-size:clamp(24px,3vw,38px);color:#e6b062;line-height:1.25}
+.kpis span{font-size:14px;color:#e2cdb2;display:block;line-height:1.4}.kpis b{white-space:nowrap}@media(max-width:600px){.kpis{grid-template-columns:1fr 1fr}.kpis div:last-child{grid-column:1/-1}}
 @media(max-width:980px){.hero .hero-in{grid-template-columns:1fr}.hero video{max-width:560px}}
 </style>
 <header class="hero">
@@ -108,7 +108,7 @@ nav.top a:hover,nav.top a:focus-visible{background:var(--tint)}
 <tr><td><b>성과 분석</b></td><td>Claude</td><td>방송 데이터·채팅 분석</td><td>2차 방송 변경 3가지, 구매전환율 19.4% → 53.8%</td><td>팀</td></tr>
 </tbody></table></div>
 <div class="grid" style="margin-top:24px">
-<div class="card"><span class="tag">효율성</span><h3 style="margin-top:10px">콘텐츠 한 편에 2~3시간, 약 1.3만 원</h3><p>촬영 장소·출연자·장비 없이 생성형 AI로 약 40편을 만들었습니다. 편당 약 200크레딧(약 1.3만 원)으로, 40편 제작비는 약 52만 원입니다.</p></div>
+<div class="card"><span class="tag">효율성</span><h3 style="margin-top:10px">콘텐츠 한 편에 2~3시간, 약 1.3만 원</h3><p>촬영 장소·출연자·장비 없이 생성형 AI로 약 40편을 만들었습니다. 한 편에 평균 2~3시간, 약 200크레딧(약 1.3만 원)이 들었습니다.</p></div>
 <div class="card"><span class="tag">효과성</span><h3 style="margin-top:10px">신규 계정에서 누적 173만 회</h3><p>새로 만든 계정에서 목표 30만 회의 약 5.8배를 기록했습니다. 조회 1위 콘텐츠는 광고 없이 74.8만 회가 나왔습니다.</p></div>
 <div class="card"><span class="tag">의사결정</span><h3 style="margin-top:10px">AI 분석이 결정을 바꿨다</h3><p>검색 데이터로 방송 시기와 라떼 세트를 정했고, 할인율 계산으로 과장 표시 위험을 미리 찾아 가격을 조정했습니다.</p></div>
 </div>
@@ -189,7 +189,7 @@ nav.top a:hover,nav.top a:focus-visible{background:var(--tint)}
 <style>
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:36px 0 12px}
 .steps div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.steps b{display:block;font-family:'Black Han Sans',sans-serif;font-weight:400;font-size:20px;color:var(--red)}
+.steps b{display:block;font-family:'Black Han Sans',sans-serif;font-weight:400;font-size:20px;line-height:1.35;color:var(--red)}
 .steps p{font-size:14px;color:var(--soft);margin-top:6px}
 </style>
 <h3 style="margin-top:44px">AI 생성형 콘텐츠 40편을 만든 방식</h3>
@@ -233,7 +233,7 @@ nav.top a:hover,nav.top a:focus-visible{background:var(--tint)}
 
 <style>
 .top1{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;align-items:start;margin-top:44px}
-.big{font-family:'Black Han Sans',sans-serif;font-size:clamp(40px,6vw,64px);color:var(--red);line-height:1}
+.big{font-family:'Black Han Sans',sans-serif;font-size:clamp(40px,6vw,64px);color:var(--red);line-height:1.2}
 @media(max-width:860px){.top1{grid-template-columns:1fr}.top1 .fig{max-width:380px}}
 </style>
 <div class="top1">
@@ -310,12 +310,12 @@ nav.top a:hover,nav.top a:focus-visible{background:var(--tint)}
 <p class="lead">1차 방송의 데이터와 시청자 의견을 분석해 2차 방송을 바꿨습니다.</p>
 <style>
 .res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.res .card b.n{display:block;font-family:'Black Han Sans',sans-serif;font-weight:400;font-size:clamp(32px,4vw,44px);color:var(--red);line-height:1.1;margin:8px 0}
+.res .card b.n{display:block;font-family:'Black Han Sans',sans-serif;font-weight:400;font-size:clamp(32px,4vw,44px);color:var(--red);line-height:1.3;margin:8px 0}
 @media(max-width:980px){.res{grid-template-columns:1fr}}
 </style>
 <div class="res">
 <div class="card"><span class="tag">1차 방송 · 11/20</span><b class="n">목표 대비 +42%</b><p>주문 27건(목표 19건), 판매액 726,680원(목표 약 51만 원), 상품 클릭 139회(목표 76회, +83%). 방송 뒤 VOD에서도 178,940원이 추가로 판매됐습니다.</p></div>
-<div class="card"><span class="tag">시청자 의견 → 2차에서 바꾼 것</span><b class="n">3가지 변화</b><p>① 채팅의 ‘호떡과 같이 먹을 조합’ 요청을 반영해 아이스크림 조합 시연 ② DP 확대(진열 상품 수를 늘려 화면을 풍부하게) ③ 정적을 줄이는 AI 캐롤 BGM</p></div>
+<div class="card"><span class="tag">시청자 의견 → 2차에서 바꾼 것</span><b class="n">3가지 변화</b><p>① 채팅의 ‘호떡과 같이 먹을 조합’ 요청을 반영해 아이스크림 조합 시연<br>② DP 확대(진열 상품 수를 늘려 화면을 풍부하게)<br>③ 정적을 줄이는 AI 캐롤 BGM</p></div>
 <div class="card"><span class="tag">2차 방송 · 11/27</span><b class="n">19.4% → 53.8%</b><p>라이브 구매전환율이 2.8배로 올라 목표(25%)의 2배를 넘었습니다. 프로젝트 전체 판매는 1,563,000원, 54건입니다.</p></div>
 </div>
 <p class="src">구매전환율 = 주문 건수 ÷ 상품 클릭 수(L.live 방송 대시보드 기준). 전체 판매액은 호떡당 대표님 집계로 방송 외 주문을 포함합니다. 두 방송은 시간대(12시·16시)가 달라, 변화는 관찰된 결과로 제시합니다.</p>
